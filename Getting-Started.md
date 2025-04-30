@@ -1,3 +1,5 @@
+Start localizing your project with very simple and quick steps:
+
 ## Download & Import  
 Simply purchase **Localization Manager** on the Asset Store and import it into your project.
 
@@ -62,6 +64,6 @@ LocalizationManager.CurrentLanguage = Language.ES;   // switches to Spanish
 
 ## Next Steps
 
-- Learn about Smart String Formatting → [Smart-Strings.md](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/Smart-Strings.md)
+- Learn about Smart String Formatting → [Smart-Strings.md](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/Smart-Strings)
 
 - Need help? → [Support](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki#support)
