@@ -3,7 +3,7 @@ Need plural-aware sentences, gendered pronouns or pretty lists without writing e
 
 ---
 
-## 1. Feature Cheat-Sheet 🧩
+## 1. Feature Cheat-Sheet
 
 | Modifier | Syntax | Example | Output (EN) |
 |----------|--------|---------|-------------|
