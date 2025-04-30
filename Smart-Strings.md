@@ -1,5 +1,3 @@
-# Smart Strings — Advanced Runtime Formatting
-
 Need plural-aware sentences, gendered pronouns or pretty lists without writing extra code?  
 **Smart Strings** let you embed mini-rules directly inside your localisation entries.
 
