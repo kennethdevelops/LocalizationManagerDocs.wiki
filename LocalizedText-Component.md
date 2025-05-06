@@ -13,13 +13,13 @@ The `LocalizedText` component allows you to automatically assign translated text
 
 ---
 
-## 🔧 How to use
+## How to use
 
 ### Step 1: Add the component
 
 Attach the `LocalizedText` script to any GameObject that has a supported text component (TextMeshPro, Text, or TextMesh).
 
-🖼️ *[Insert screenshot of Inspector with component added]*
+*[Insert screenshot of Inspector with component added]*
 
 ### Step 2: Assign the key
 
@@ -31,7 +31,7 @@ In the inspector, set the `Key` field to match the localization entry defined in
 
 ---
 
-## 🧪 Editor Testing Tools
+## Editor Testing Tools
 
 The `LocalizedText` component includes built-in tools to preview translations directly in the editor:
 
