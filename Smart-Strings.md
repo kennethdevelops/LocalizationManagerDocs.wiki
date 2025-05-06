@@ -66,7 +66,7 @@ Supports `"M"`, `"F"`, or anything else as neutral (`"they"` form).
 |`"{name} changed {gender:his\|her\|their} outfit."`|`LocalizationManager.Get("npc_outfit", new { name = "Alex", gender = "M" });`|`Alex changed his outfit.`|
 |`"{name} changed {gender:his\|her\|their} outfit."`|`LocalizationManager.Get("npc_outfit", new { name = "Sky", gender = "X" });`|`Sky changed their outfit.`|
 
-*You must provide `gender = "M"`, `"F"` to select masculine/feminine or `"X"` for others. It also works with only `M/F`*
+*You must provide `gender = "M"`, `"F"` to select masculine/feminine.*
 
 ---
 
