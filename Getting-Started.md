@@ -69,6 +69,20 @@ LocalizationManager.CurrentLanguage = Language.ES; // switches to Spanish
 
 All active `LocalizedText` components will update immediately.
 
+You can respond to language changes through code using the `OnLanguageUpdate` event:
+
+```csharp
+LocalizationManager.OnLanguageUpdate += LanguageUpdateHandler;
+```
+
+```csharp
+private void LanguageUpdateHandler(string langCode)
+{
+    Debug.Log("Language changed to: " + langCode);
+    // You can react to changes here (e.g., reload audio, update UI)
+}
+```
+
 
 ## Next Steps
 
