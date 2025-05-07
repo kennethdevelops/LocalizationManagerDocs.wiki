@@ -89,7 +89,3 @@ The localization system will automatically match these codes and load the correc
 ## Best Practice
 
 We recommend always specifying regional variants where possible (e.g., `EN_US`, `ES_ES`) to ensure accuracy and support for country-specific phrasing, spelling, and grammar.
-
----
-
-With this flexible system, you're ready to localize your game for players around the world!
