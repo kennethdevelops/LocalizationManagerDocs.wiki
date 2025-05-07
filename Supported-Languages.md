@@ -47,7 +47,7 @@ Here are the languages and regional variants supported out of the box:
 
 ---
 
-## 🔧 Adding Custom Languages
+## Adding Custom Languages
 
 Need to add a dialect or rare locale not included by default?  
 No problem!
