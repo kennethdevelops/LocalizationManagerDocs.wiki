@@ -1,69 +1,77 @@
-Start localizing your project with very simple and quick steps:
+Start localizing your project with just a few simple steps — no configuration or manual setup required!
 
-## Download & Import  
+## Download & Import
+
 Simply purchase **Localization Manager** on the Asset Store and import it into your project.
 
-![ImportPackage]()
+📷 *[Insert Screenshot: Package Import]*
 
 ---
 
-## Open the Config  
-Open **Tools ▸ KennethDevelops ▸ Localization Manager ▸ Open Config** to bring up the `LocalizationConfig` asset inside the Inspector.
+## Add Your CSV Files
 
-![OpenConfig]()
+To import your localization data:
 
----
+1. Create a folder named `Localization` inside any `Resources` folder.  
+   *(e.g. `Assets/Resources/Localization`)*  
+2. Drag and drop your `.csv` files into that folder.  
+3. The extension will be **automatically renamed to `.csvloc`** by the system.  
+4. That’s it — your CSVs are now imported and ready to use!
 
-## Assign your CSV(s)  
-1. In the `LocalizationConfig` asset, drag one or more CSV files into **Localization CSVs**.  
-2. *Trying it out?* – An example file ships at  
-   `Assets/Plugins/KennethDevelops/Localization/Resources/example_data.csv`.  
-3. Need to export a CSV from Google Sheets or Excel?  
-   See **[Exporting a CSV](Exporting-CSV.md)**.
+> ⚠️ If you later move a `.csvloc` file outside a `Localization` folder (within Unity), the extension is automatically reverted back to `.csv`.
 
-![AssignCSV]()
+📷 *[Insert Screenshot: CSV in Resources/Localization and renamed to .csvloc]*
 
 ---
 
-## Bake the Data  
-Convert the CSV(s) to fast, per-group ScriptableObjects:
+## Trying it Out?
 
-| Option | How |
-| ------ | --- |
-| **A.** Click **Bake Data** at the bottom of the `LocalizationConfig` inspector – one click and done. |
-| **B.** Use **Tools ▸ KennethDevelops ▸ Localization Manager ▸ Refresh Data** to re-bake at any time. |
+An example file is included for testing:
+```
+Assets/Plugins/KennethDevelops/Localization/Resources/example_data.csv
+```
 
-When baking finishes the console prints *“Localization data refreshed.”*
-
-![BakeButton]()
+Need help exporting your own CSV from Google Sheets or Excel?  
+Check out the guide: **[How to Format & Export a CSV](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/How-To-Format-&-Export-a-CSV)**
 
 ---
 
-## Display Localised Text
+## Display Localized Text
 
-### A) No-code (Designer-friendly)  
-1. Add a **Text**, **TextMeshPro UGUI**, or legacy **TextMesh** component to the GameObject.  
-2. Attach **LocalizedText** to the *same* object.  
-3. Enter the **Key** you want displayed (for example `menu_play`).  
-4. That’s it – the text updates automatically and reacts to language changes at runtime.
+### A) No-code (Designer-friendly)
 
-![LocalizedTextInspector]()
+1. Add a **Text**, **TextMeshPro**, or **TextMesh** component to the GameObject.  
+2. Attach a **LocalizedText** component to the same object.  
+3. Set the **Key** field to a value present in your CSV.  
+4. Done! The component auto-updates with the current language and tracks any runtime changes.
 
-### B) Code-only (One-liner)  
+📷 *[Insert Screenshot: LocalizedText in Inspector]*
+
+---
+
+### B) Code-only (One-liner)
+
+Use the `LocalizationManager.Get()` method to retrieve any string:
+
 ```csharp
 scoreLabel.text = LocalizationManager.Get("ui_score");
 ```
 
+---
+
 ## Changing Language at Runtime
 
-Switch languages instantly and every **LocalizedText** updates:
+Update the language by assigning `LocalizationManager.CurrentLanguage`:
 
 ```csharp
-LocalizationManager.CurrentLanguage = Language.ES;   // switches to Spanish
+LocalizationManager.CurrentLanguage = Language.ES; // switches to Spanish
 ```
+
+All active `LocalizedText` components will update immediately.
+
 
 ## Next Steps
 
-- Learn about Smart String Formatting → [Smart-Strings.md](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/Smart-Strings)
+- Learn about Smart String Formatting → [Smart-Strings](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/Smart-Strings)
 
 - Need help? → [Support](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki#support)
