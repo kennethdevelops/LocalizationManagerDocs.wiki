@@ -105,7 +105,7 @@ Languages are stored using the custom `Language` enum, which includes:
 - All Unity `SystemLanguage` values
 - Regional variants like `EN_US`, `ES_MX`, `PT_BR`, etc.
 
-You can view the full list in the Language enum file.
+You can view the [full list here](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/Supported-Languages) or in the Language script.
 
 ---
 
