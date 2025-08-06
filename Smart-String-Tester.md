@@ -1,4 +1,4 @@
-The **Smart String Tester** is a powerful in-editor tool designed to preview how your smart string localization entries will render in different runtime scenarios — without having to enter Play Mode or run the game. This saves you time when testing dynamic, variable-filled strings for menus, dialogue, and UI.
+The **Smart String Tester** is a powerful in-editor tool designed to preview how your smart string localization entries will render in different runtime scenarios, without having to enter Play Mode or run the game. This saves you time when testing dynamic, variable-filled strings for menus, dialogue, and UI.
 
 ![Smart String Window](URL)
 
@@ -25,7 +25,7 @@ Participants: {participants:list:{}|, |, and }.
 
 ### JSON Arguments
 
-Here you provide the mock runtime data. The format must be valid JSON using double-quoted keys and values. This data does **not** directly translate to the code-side API — it's only for preview purposes in the editor.
+Here you provide the mock runtime data. The format must be valid JSON using double-quoted keys and values. This data does **not** directly translate to the code-side API, it's only for preview purposes in the editor.
 
 ```json
 {
@@ -62,7 +62,7 @@ You can copy it with a single click to help write scripts faster.
 
 ### Live Feedback
 
-As long as your JSON is valid, the result is **live-updated** automatically. No need to press any button to preview changes — simply edit the inputs, and you'll instantly see the output.
+As long as your JSON is valid, the result is **live-updated** automatically. No need to press any button to preview changes, simply edit the inputs, and you'll instantly see the output.
 
 ---
 
