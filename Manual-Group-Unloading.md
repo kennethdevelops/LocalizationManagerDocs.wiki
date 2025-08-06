@@ -28,4 +28,4 @@ For example:
 | `pause_resume` | `pause` | `resume` |
 | `titlescreen_start` | `titlescreen` | `start` |
 
-This allows you to logically separate keys per screen, menu, or purpose — which also works perfectly with **manual eviction**.
+This allows you to logically separate keys per screen, menu, or purpose, which also works perfectly with **manual eviction**.
