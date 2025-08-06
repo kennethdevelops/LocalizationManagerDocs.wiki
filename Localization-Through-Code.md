@@ -80,6 +80,22 @@ LocalizationManager.CurrentLanguage = Language.ES;
 ```
 
 All `LocalizedText` components in the scene will update automatically.
+This will also trigger the OnLanguageUpdate event on LocalizationManager, which is useful to respond to language changes through code, like this:
+
+```csharp
+LocalizationManager.OnLanguageUpdate += LanguageUpdateHandler;
+```
+
+```csharp
+// You can react to changes here (e.g., reload audio, update UI)
+private void LanguageUpdateHandler(string langCode)
+{
+    Debug.Log("Language changed to: " + langCode);
+    
+    //simply asking for the text with another .Get() will update with the correct language
+    scoreLabel.text = LocalizationManager.Get("ui_score");
+}
+```
 
 ---
 
