@@ -8,6 +8,22 @@ Simply purchase **Localization Manager** on the Asset Store and import it into y
 
 ---
 
+## Create your Sheet
+
+In Microsoft Excel, Google Sheets or similar, make a table with this format:
+
+| key                 | EN         | ES            | FR              |
+|---------------------|------------|---------------|-----------------|
+| titlescreen_start   | Start Game | Iniciar juego | Démarrer le jeu |
+| titlescreen_options | Options    | Opciones      | Options         |
+| titlescreen_exit    | Exit       | Salir         | Quitter         |
+
+First column's header is always called "key" in lower case, while the rest of headers are the language codes that you are going to be using in your game. The order of the languages can be any you want, as long as you use the correct codes stated here, so the system correctly correlates your text to the correct locale. By default, there's support for over 60 locales, but you can add even more.
+
+After this, you only need to [export a CSV file](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/How-To-Format-&-Export-a-CSV) to continue with the guide.
+
+For a more detailed guide on how to format and export a CSV file, [click here](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/How-To-Format-&-Export-a-CSV).
+
 ## Add Your CSV Files
 
 To import your localization data:
@@ -16,7 +32,7 @@ To import your localization data:
    *(e.g. `Assets/Resources/Localization`)*  
 2. Drag and drop your `.csv` files into that folder.  
 3. The extension will be **automatically renamed to `.csvloc`** by the system.  
-4. That’s it — your CSVs are now imported and ready to use!
+4. That’s it, your CSVs are now imported and ready to use!
 
 > ⚠️ If you later move a `.csvloc` file outside a `Localization` folder (within Unity), the extension is automatically reverted back to `.csv`.
 
@@ -43,7 +59,7 @@ Check out the guide: **[How to Format & Export a CSV](https://github.com/kenneth
 1. Add a **Text**, **TextMeshPro**, or **TextMesh** component to the GameObject.  
 2. Attach a **LocalizedText** component to the same object.  
 3. Set the **Key** field to a value present in your CSV.  
-4. Done! The component auto-updates with the current language and tracks any runtime changes.
+4. Done! The component auto-updates with the current language and tracks any runtime changes (when players manually change their language, for example).
 
 📷 *[Insert Screenshot: LocalizedText in Inspector]*
 
@@ -76,10 +92,13 @@ LocalizationManager.OnLanguageUpdate += LanguageUpdateHandler;
 ```
 
 ```csharp
+// You can react to changes here (e.g., reload audio, update UI)
 private void LanguageUpdateHandler(string langCode)
 {
     Debug.Log("Language changed to: " + langCode);
-    // You can react to changes here (e.g., reload audio, update UI)
+    
+    //simply asking for the text with another .Get() will update with the correct language
+    scoreLabel.text = LocalizationManager.Get("ui_score");
 }
 ```
 
