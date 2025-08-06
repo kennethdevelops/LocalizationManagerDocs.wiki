@@ -1,6 +1,6 @@
 The **Localization Setup** tool is a powerful editor window that helps you quickly audit, manage, and assign localization keys to text components across your scene.
 
-Use this tool especially when localizing an existing project — it helps you find every piece of text content and wire them up to your CSV in seconds.
+Use this tool especially if you're using LocalizationManager on an already existing project — it helps you find every piece of text content and wire them up to your CSV in seconds.
 
 
 ## Opening the Tool
