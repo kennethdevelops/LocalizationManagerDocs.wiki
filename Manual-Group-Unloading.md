@@ -1,4 +1,4 @@
-By default, `LocalizationManager` uses an **auto-eviction strategy** to control memory usage, but you can override this for large projects by switching to **Manual Eviction Mode** in the `LocalizationConfig` asset.
+By default, `LocalizationManager` uses an **auto-eviction strategy** to control memory usage, but you can override this for large projects by switching to **Manual Eviction Mode** in the `Localization Config` (Tools > KennethDevelops > Localization Manager > Open Config)
 
 This gives you control over what localized data stays in memory.
 
