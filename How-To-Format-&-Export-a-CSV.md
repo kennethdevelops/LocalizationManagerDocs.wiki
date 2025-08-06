@@ -53,7 +53,7 @@ You can create your CSVs using Google Sheets, Microsoft Excel, LibreOffice, or a
 
 1. Create your spreadsheet with the required structure.
 2. Go to **File → Download → Comma Separated Values (.csv)**.
-3. Save it in your project Assets folder (wherever you want) and then set it up on LocalizationConfig (Tools → KennethDevelops → Localization Manager → Open Config)
+3. Save it in your project Localization folder (In the Assets folder, inside any Resources folder, you need to create a folder called "Localization"). You can learn more in [the Getting Started Guide](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/Getting-Started)
 
 
 ---
@@ -62,7 +62,7 @@ You can create your CSVs using Google Sheets, Microsoft Excel, LibreOffice, or a
 
 1. Structure your sheet the same way.
 2. Go to **File → Save As → CSV (Comma delimited) (.csv)**.
-3. Save it in your project (wherever you want) and then set it up on LocalizationConfig (Tools → KennethDevelops → Localization Manager → Open Config)
+3. Save it in your project Localization folder (In the Assets folder, inside any Resources folder, you need to create a folder called "Localization"). You can learn more in [the Getting Started Guide](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/Getting-Started)
 
 
 ---
@@ -72,7 +72,7 @@ You can create your CSVs using Google Sheets, Microsoft Excel, LibreOffice, or a
 1. After creating your table, go to **File → Save As**.
 2. Select **Text CSV (.csv)** as the format.
 3. Ensure UTF-8 encoding is selected.
-4. Save it in your project (wherever you want) and then set it up on LocalizationConfig (Tools → KennethDevelops → Localization Manager → Open Config)
+4. Save it in your project Localization folder (In the Assets folder, inside any Resources folder, you need to create a folder called "Localization"). You can learn more in [the Getting Started Guide](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/Getting-Started)
 
 
 ---
