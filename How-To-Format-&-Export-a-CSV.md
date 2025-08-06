@@ -8,11 +8,13 @@ Your CSV must follow a specific structure to be parsed correctly.
 
 ### Required Format
 
-The **first row** is the header. The first column is always `Key`, followed by one column per language code:
+The **first row** is the header. The first column is always `key`, followed by one column per language code:
   
-|Key|EN|ES|JA|
-|---|--|--|--|
-|menu_title|Start Game|Comenzar Juego|ゲームを始める|
+| key                 | EN         | ES            | FR              |
+|---------------------|------------|---------------|-----------------|
+| titlescreen_start   | Start Game | Iniciar juego | Démarrer le jeu |
+| titlescreen_options | Options    | Opciones      | Options         |
+| titlescreen_exit    | Exit       | Salir         | Quitter         |
 
 You can learn supported languages and languages codes by default here: [Supported Languages](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/Supported-Languages)
 
