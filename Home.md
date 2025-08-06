@@ -9,7 +9,7 @@ Unlike other tools, LocalizationManager’s strengths lie in:
 LocalizationManager solves one of the most common struggles in multi-language games: creating readable, maintainable, and adaptable text without bloated setups or steep learning curves. With just one line of code:
 
 ```csharp
-LocalizationManager.Get("welcome_message");
+LocalizationManager.Get("general_welcomemessage");
 ```
 
 You can retrieve the correct language string based on your configuration — and if needed, inject dynamic data with advanced formatting capabilities like pluralisation, gender, and conditional logic.
