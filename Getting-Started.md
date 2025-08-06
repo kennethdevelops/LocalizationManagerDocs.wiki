@@ -18,7 +18,7 @@ In Microsoft Excel, Google Sheets or similar, make a table with this format:
 | titlescreen_options | Options    | Opciones      | Options         |
 | titlescreen_exit    | Exit       | Salir         | Quitter         |
 
-First column's header is always called "key" in lower case, while the rest of headers are the language codes that you are going to be using in your game. The order of the languages can be any you want, as long as you use the correct codes stated here, so the system correctly correlates your text to the correct locale. By default, there's support for over 60 locales, but you can add even more.
+First column's header is always called "key" in lower case, while the rest of headers are the [language codes](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/Supported-Languages) that you are going to be using in your game. The order of the languages can be any you want, as long as you use the correct codes stated here, so the system correctly correlates your text to the correct locale. By default, there's support for over 60 locales, but you can add even more.
 
 After this, you only need to [export a CSV file](https://github.com/kennethdevelops/LocalizationManagerDocs/wiki/How-To-Format-&-Export-a-CSV) to continue with the guide.
 
