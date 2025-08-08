@@ -9,7 +9,7 @@ The `LocalizedText` component allows you to automatically assign translated text
 - Supports Unity UI (`Text`), TextMesh Pro (`TMP_Text`), and legacy `TextMesh` components.
 - Allows previewing a specific language in the Editor for testing.
 
-🖼️ *[Insert screenshot of a GameObject with LocalizedText attached here]*
+![LocalizedText Inspector](https://github.com/kennethdevelops/LocalizationManagerDocs/blob/main/LocalizedText_screenshot.png)
 
 ---
 
@@ -27,8 +27,6 @@ In the inspector, set the `Key` field to match the localization entry defined in
 
 > If left empty, the component will auto-detect the initial text and use that as the key (not recommended for production).
 
-*[Insert screenshot of the Key field populated]*
-
 ---
 
 ## Editor Testing Tools
@@ -37,8 +35,6 @@ The `LocalizedText` component includes built-in tools to preview translations di
 
 - **Test Language** (dropdown): Choose a language (from the baked list).
 - **Test Button**: Updates the text to show how it looks in the selected language.
-
-*[Insert screenshot of the inspector with Test Language and button]*
 
 ---
 
