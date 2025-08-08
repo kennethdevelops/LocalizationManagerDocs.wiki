@@ -11,6 +11,8 @@ You can find the Localization Setup window under:
 Tools > KennethDevelops > Localization Manager > Localization Setup
 ```
 
+![LocalizationSetup Editor Window](https://github.com/kennethdevelops/LocalizationManagerDocs/blob/main/LocalizationSetup_screenshot.png)
+
 ---
 
 ## Filter Panel
