@@ -2,9 +2,7 @@ Start localizing your project with just a few simple steps — no configuration 
 
 ## Download & Import
 
-Simply purchase **Localization Manager** on the Asset Store and import it into your project.
-
-📷 *[Insert Screenshot: Package Import]*
+Simply purchase **Localization Manager** on the Asset Store and import it into your project by going into Package Manager > My Assets and searching for LocalizationManager, where you can then download and import it.
 
 ---
 
@@ -36,8 +34,6 @@ To import your localization data:
 
 > ⚠️ If you later move a `.csvloc` file outside a `Localization` folder (within Unity), the extension is automatically reverted back to `.csv`.
 
-📷 *[Insert Screenshot: CSV in Resources/Localization and renamed to .csvloc]*
-
 ---
 
 ## Trying it Out?
@@ -61,7 +57,7 @@ Check out the guide: **[How to Format & Export a CSV](https://github.com/kenneth
 3. Set the **Key** field to a value present in your CSV.  
 4. Done! The component auto-updates with the current language and tracks any runtime changes (when players manually change their language, for example).
 
-📷 *[Insert Screenshot: LocalizedText in Inspector]*
+![LocalizedText Inspector view](https://github.com/kennethdevelops/LocalizationManagerDocs/blob/main/LocalizedText_screenshot.png)
 
 ---
 
