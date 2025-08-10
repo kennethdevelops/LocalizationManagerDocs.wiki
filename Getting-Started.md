@@ -40,7 +40,7 @@ To import your localization data:
 
 An example file is included for testing:
 ```
-Assets/Plugins/KennethDevelops/Localization/Resources/Localization/example_data.csvloc
+Assets/Plugins/KennethDevelops/Localization/Sample/example_data.csv
 ```
 
 Need help exporting your own CSV from Google Sheets or Excel?  
