@@ -1,4 +1,4 @@
-LocalizationManager is a simple yet powerful tool designed to streamline the localisation process in Unity. Whether you're a solo dev or part of a large team, it helps you manage multilingual content with ease, from short dialogues and UI text to entire smart-formatted conversations. 
+LocalizationManager is a simple yet powerful tool designed to streamline the localization process in Unity. Whether you're a solo dev or part of a large team, it helps you manage multilingual content with ease, from short dialogues and UI text to entire smart-formatted conversations. 
 
 Unlike other tools, LocalizationManager’s strengths lie in:
 
