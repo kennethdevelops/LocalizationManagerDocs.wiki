@@ -16,6 +16,10 @@ You can retrieve the correct language string based on your configuration, and if
 
 Whether you’re building a small mobile game or a rich narrative experience, LocalizationManager adapts to your workflow and scales with your content.
 
+## Download
+
+[You can get Localization Manager here](https://assetstore.unity.com/packages/tools/localization/localization-manager-316960)
+
 ## Support
 For any issues, questions, or feedback, feel free to reach out to us at [kennethdevelops+support@gmail.com](mailto:kennethdevelops+support@gmail.com). Please include any relevant screenshots, videos, or reproduction steps to help us assist you more efficiently.
 
